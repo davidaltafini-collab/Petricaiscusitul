@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html lang="english">
+  <head>
+    <title>exported project</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8" />
+    <meta property="twitter:card" content="summary_large_image" />
+
+    <style data-tag="reset-style-sheet">
+      html {  line-height: 1.15;}body {  margin: 0;}* {  box-sizing: border-box;  border-width: 0;  border-style: solid;  -webkit-font-smoothing: antialiased;}p,li,ul,pre,div,h1,h2,h3,h4,h5,h6,figure,blockquote,figcaption {  margin: 0;  padding: 0;}button {  background-color: transparent;}button,input,optgroup,select,textarea {  font-family: inherit;  font-size: 100%;  line-height: 1.15;  margin: 0;}button,select {  text-transform: none;}button,[type="button"],[type="reset"],[type="submit"] {  -webkit-appearance: button;  color: inherit;}button::-moz-focus-inner,[type="button"]::-moz-focus-inner,[type="reset"]::-moz-focus-inner,[type="submit"]::-moz-focus-inner {  border-style: none;  padding: 0;}button:-moz-focus,[type="button"]:-moz-focus,[type="reset"]:-moz-focus,[type="submit"]:-moz-focus {  outline: 1px dotted ButtonText;}a {  color: inherit;  text-decoration: inherit;}pre {  white-space: normal;}input {  padding: 2px 4px;}img {  display: block;}details {  display: block;  margin: 0;  padding: 0;}summary::-webkit-details-marker {  display: none;}[data-thq="accordion"] [data-thq="accordion-content"] {  max-height: 0;  overflow: hidden;  transition: max-height 0.3s ease-in-out;  padding: 0;}[data-thq="accordion"] details[data-thq="accordion-trigger"][open] + [data-thq="accordion-content"] {  max-height: 1000vh;}details[data-thq="accordion-trigger"][open] summary [data-thq="accordion-icon"] {  transform: rotate(180deg);}html { scroll-behavior: smooth  }
+    </style>
+    <style data-tag="default-style-sheet">
+      html {
+        font-family: Inter;
+        font-size: 16px;
+      }
+
+      body {
+        font-weight: 400;
+        font-style:normal;
+        text-decoration: none;
+        text-transform: none;
+        letter-spacing: normal;
+        line-height: 1.15;
+        color: var(--dl-color-theme-neutral-dark);
+        background: var(--dl-color-theme-neutral-light);
+
+        fill: var(--dl-color-theme-neutral-dark);
+      }
+    </style>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/animate.css@4.1.1/animate.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    
+  </head>
+  <body>
+    <div class="zoom-wrap">
+  <div class="zoom-content">
+
+
+    <link rel="stylesheet" href="./style.css" />
+    <div>
+      <link href="./index.css" rel="stylesheet" />
+
+      <div class="framedesktopsize-w1728h5149-container1">
+        <div class="framedesktopsize-w1728h5149-framedesktopsize-w1728h5149">
+          <div class="framedesktopsize-w1728h5149-header1">
+            <div class="framedesktopsize-w1728h5149-header2">
+              <div class="framedesktopsize-w1728h5149-header3">
+                <div class="framedesktopsize-w1728h5149-group14">
+                  
+                </div>
+                <img
+                  src="public/headerlogo1351-ouf-200w.png"
+                  alt="headerlogo1351"
+                  class="framedesktopsize-w1728h5149-headerlogo"
+                />
+                <span class="framedesktopsize-w1728h5149-text10">
+                  Programeaza
+                </span>
+                <div class="framedesktopsize-w1728h5149-pageselectionheader1">
+                  <span class="framedesktopsize-w1728h5149-text11">Acasa</span>
+                </div>
+                <div class="framedesktopsize-w1728h5149-pageselectionheader2">
+                  <span class="framedesktopsize-w1728h5149-text12">
+                    Contact
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="framedesktopsize-w1728h5149-content1">
+            <div class="framedesktopsize-w1728h5149-contentpage11">
+              <div class="framedesktopsize-w1728h5149-contentpage12">
+                <img
+                  src="public/ellipse12236-1y0d-700h.png"
+                  alt="Ellipse12236"
+                  class="framedesktopsize-w1728h5149-ellipse12"
+                />
+                <img
+                  src="public/ellipse11234-b8b-700h.png"
+                  alt="Ellipse11234"
+                  class="framedesktopsize-w1728h5149-ellipse11"
+                />
+                <img
+                  src="public/ellipse10233-sx3-600h.png"
+                  alt="Ellipse10233"
+                  class="framedesktopsize-w1728h5149-ellipse10"
+                />
+                <img
+                  src="public/rosegoldfemininecalligraphymonogramlogo411232-163e-1000w.png"
+                  alt="RoseGoldFeminineCalligraphyMonogramLogo411232"
+                  class="framedesktopsize-w1728h5149-rose-gold-feminine-calligraphy-monogram-logo411"
+                />
+                <span class="framedesktopsize-w1728h5149-text13">
+                  <span>EXPERIENTA</span>
+                  <br />
+                  <span>DE 30 DE ANI</span>
+                </span>
+                <img
+                  src="public/ellipse142312-bp6j-200w.png"
+                  alt="Ellipse142312"
+                  class="framedesktopsize-w1728h5149-ellipse14"
+                />
+                <img
+                  src="public/ellipse132311-e9p-200h.png"
+                  alt="Ellipse132311"
+                  class="framedesktopsize-w1728h5149-ellipse131"
+                />
+                <img
+                  src="public/rectangle172318-17e-200h.png"
+                  alt="Rectangle172318"
+                  class="framedesktopsize-w1728h5149-rectangle171"
+                />
+                <img
+                  src="public/rectangle162317-iaa8-200h.png"
+                  alt="Rectangle162317"
+                  class="framedesktopsize-w1728h5149-rectangle161"
+                />
+                <a href="tel:+40756929352"
+   class="pi-call-overlay-2"
+   aria-label="Sună acum la 0756 929 352"></a>
+
+                <span class="framedesktopsize-w1728h5149-text17">
+                  <span>Reparații rapide și sigure cu zâmbetul pe buze.</span>
+                  <br />
+                  <span>
+                    De la prize la instalatii electrice – Petrica le rezolvă pe
+                    toate!
+                  </span>
+                </span>
+                <span class="framedesktopsize-w1728h5149-text21">
+                  Esti pe maini Bune!
+                </span>
+                <img
+                  src="public/line32343-oco5j.svg"
+                  alt="Line32343"
+                  class="framedesktopsize-w1728h5149-line3"
+                />
+                <img
+                  src="public/line42344-isvq.svg"
+                  alt="Line42344"
+                  class="framedesktopsize-w1728h5149-line4"
+                />
+                <img
+                  src="public/polygon42313-gj25.svg"
+                  alt="Polygon42313"
+                  class="framedesktopsize-w1728h5149-polygon4"
+                />
+                <span class="framedesktopsize-w1728h5149-text22">
+                  0756929352
+                </span>
+                <img
+                  src="public/vector62338-9bxb.svg"
+                  alt="Vector62338"
+                  class="framedesktopsize-w1728h5149-vector6"
+                />
+                <img
+                  src="public/ellipse132341-p3p5-200h.png"
+                  alt="Ellipse132341"
+                  class="framedesktopsize-w1728h5149-ellipse132"
+                />
+                <img
+                  src="public/ellipse132341-p3p5-200h.png"
+                  alt="Ellipse132341"
+                  class="framedesktopsize-w1728h5149-ellipse133"
+                />
+                <img
+                  src="public/vector72340-yydv.svg"
+                  alt="Vector72340"
+                  class="framedesktopsize-w1728h5149-vector7"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="framedesktopsize-w1728h5149-container2">
+            <div class="framedesktopsize-w1728h5149-container3">
+              <div class="framedesktopsize-w1728h5149-container4">
+                <div class="framedesktopsize-w1728h5149-container5">
+                  <div class="framedesktopsize-w1728h5149-container6">
+                    <div class="framedesktopsize-w1728h5149-container7">
+                      <div class="framedesktopsize-w1728h5149-content2">
+                        <div class="framedesktopsize-w1728h5149-contentpage21">
+                          <div
+                            class="framedesktopsize-w1728h5149-contentpage22"
+                          >
+                            <img
+                              src="public/ellipse152051-kee1-500h.png"
+                              alt="Ellipse152051"
+                              class="framedesktopsize-w1728h5149-ellipse15"
+                            />
+                            <img
+                              src="public/ellipse162051-4mdg-500h.png"
+                              alt="Ellipse162051"
+                              class="framedesktopsize-w1728h5149-ellipse16"
+                            />
+                            <img
+                              src="public/rectangle212472-8h0i-400h.png"
+                              alt="Rectangle212472"
+                              class="framedesktopsize-w1728h5149-rectangle21"
+                            />
+                            <img
+                              src="public/rectangle222473-jfr-400h.png"
+                              alt="Rectangle222473"
+                              class="framedesktopsize-w1728h5149-rectangle22"
+                            />
+                            <img
+                              src="public/rectangle202471-f26u-300w.png"
+                              alt="Rectangle202471"
+                              class="framedesktopsize-w1728h5149-rectangle20"
+                            />
+                            <img
+                              src="public/rectangle232474-va54-300w.png"
+                              alt="Rectangle232474"
+                              class="framedesktopsize-w1728h5149-rectangle23"
+                            />
+                            <img
+                              src="public/rectangle192469-2uf-300w.png"
+                              alt="Rectangle192469"
+                              class="framedesktopsize-w1728h5149-rectangle19"
+                            />
+                            <div class="framedesktopsize-w1728h5149-group27">
+                              <span class="framedesktopsize-w1728h5149-text23">
+                                Program flexibil
+                              </span>
+                              <img
+                                src="public/line52366-taww.svg"
+                                alt="Line52366"
+                                class="framedesktopsize-w1728h5149-line51"
+                              />
+                            </div>
+                            <img
+                              src="public/rectangle173211-w0nl-200h.png"
+                              alt="Rectangle173211"
+                              class="framedesktopsize-w1728h5149-rectangle172"
+                            />
+                            <img
+                              src="public/rectangle163211-tgor-500w.png"
+                              alt="Rectangle163211"
+                              class="framedesktopsize-w1728h5149-rectangle162"
+                            /><a
+  href="https://wa.me/40756929352?text=Bună Petrică,%0A
+Mă numesc: _______%0A
+Doresc intervenție pentru: _______%0A
+Data dorită: _______%0A
+Mulțumesc anticipat!
+"
+  class="pi-wa-overlay-prog"
+  aria-label="Programează-te pe WhatsApp">
+</a>
+
+                            <span class="framedesktopsize-w1728h5149-text24">
+                              Programeaza-te
+                            </span>
+                            <img
+                              src="public/rectangle242475-auhb-300w.png"
+                              alt="Rectangle242475"
+                              class="framedesktopsize-w1728h5149-rectangle24"
+                            />
+                            <img
+                              src="public/rosegoldfemininecalligraphymonogramlogo4812470-5le-1400h.png"
+                              alt="RoseGoldFeminineCalligraphyMonogramLogo4812470"
+                              class="framedesktopsize-w1728h5149-rose-gold-feminine-calligraphy-monogram-logo481"
+                            />
+                            <span class="framedesktopsize-w1728h5149-text25">
+                              Telefonic
+                            </span>
+                            <span class="framedesktopsize-w1728h5149-text26">
+                              Programarile Se Fac In Functie De Disponibilitatea
+                              Clientului, Direct Pe Site Sau Prin Apel Telefonic
+                            </span>
+                            <span class="framedesktopsize-w1728h5149-text27">
+                              <br class="framedesktopsize-w1728h5149-text28" />
+                              <br class="framedesktopsize-w1728h5149-text29" />
+                              <span class="framedesktopsize-w1728h5149-text30">
+                                CAND AI NEVOIE
+                              </span>
+                              <span
+                                class="framedesktopsize-w1728h5149-text31"
+                              ></span>
+                              <br class="framedesktopsize-w1728h5149-text32" />
+                              <span class="framedesktopsize-w1728h5149-text33">
+                                SUNT ACOLO!
+                              </span>
+                              <br />
+                            </span>
+                            <span class="framedesktopsize-w1728h5149-text35">
+                              <span class="framedesktopsize-w1728h5149-text36">
+                                TU DECIZI
+                              </span>
+                              <br />
+                            </span>
+                            <span class="framedesktopsize-w1728h5149-text38">
+                              Online
+                            </span>
+                            <span class="framedesktopsize-w1728h5149-text39">
+                              SAU
+                            </span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <img
+              src="public/rosegoldfemininecalligraphymonogramlogo4822476-i3g-1000w.png"
+              alt="RoseGoldFeminineCalligraphyMonogramLogo4822476"
+              class="framedesktopsize-w1728h5149-rose-gold-feminine-calligraphy-monogram-logo482"
+            />
+          </div>
+          <div class="framedesktopsize-w1728h5149-content3">
+            <div class="framedesktopsize-w1728h5149-contentpage31">
+              <div class="framedesktopsize-w1728h5149-contentpage32">
+                <span class="framedesktopsize-w1728h5149-text40">
+                  Petrica Iscusitul Iti ofera solutii smart home
+                </span>
+                <img
+                  src="public/deliciousicecreamstudio23215069660613311-js1-1400w.png"
+                  alt="deliciousicecreamstudio23215069660613311"
+                  class="framedesktopsize-w1728h5149-deliciousicecreamstudio2321506966061"
+                />
+                <span class="framedesktopsize-w1728h5149-text41">
+                  CASELE MODERNE MERITA SOLUTII INTELIGENTE.
+                </span>
+                <span class="framedesktopsize-w1728h5149-text42">
+                  Ce mai astepti?
+                </span>
+                <img
+                  src="public/line83312-c06t.svg"
+                  alt="Line83312"
+                  class="framedesktopsize-w1728h5149-line8"
+                />
+                <span class="framedesktopsize-w1728h5149-text43">
+                  <span>CONSULTATIE GRATIS</span>
+                  <br />
+                </span>
+                <img
+                  src="public/polygon53313-ygfd.svg"
+                  alt="Polygon53313"
+                  class="framedesktopsize-w1728h5149-polygon5"
+                />
+              </div>
+            </div>
+          </div>
+<!-- ==================== PROGRAMARE ===================== --> <section id="programare" class="pi-programare"> <p class="pi-eyebrow">Program flexibil</p> <div class="pi-underline"></div> <h2 class="programare-title">Programează o intervenție</h2> <form class="programare-form" action="#" method="post"> <input type="text" name="nume" placeholder="Nume complet" required> <input type="tel" name="telefon" placeholder="Telefon" required> <textarea name="mesaj" rows="4" placeholder="Mesaj / Detalii intervenție"></textarea> <div class="programare-actions"> <button type="submit" class="btn-submit">Trimite cererea</button> <!-- WhatsApp în formular --> <a class="btn-whatsapp" href="https://wa.me/40756929352?text=Salut%20Petrica!%20As%20vrea%20o%20programare%20pentru..." target="_blank" rel="noopener"> <!-- icon WhatsApp (SVG) --> <svg width="10%" height="5%" viewBox="0 0 20605 14571" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;"><g><g><circle cx="10300.196" cy="7283.713" r="6852.408" style="fill:#25d366;"/><path d="M9836.596,11674.179c-42.883,-6.142 -422.292,-60.5 -534.246,-88.279c-931.679,-231.179 -985.858,-455.204 -1218.658,-397.463c-588.396,145.946 -581.683,164.462 -1171.596,307.992c-586.946,142.808 -1009.421,288.462 -1044.579,249.017c-26.05,-29.229 545.158,-1994.621 594.887,-2238.017c17.346,-84.896 -170.137,-227.196 -392.387,-958.696c-878.163,-2890.317 1394.788,-5826.779 4429.425,-5683.075c314.154,14.875 2213.842,104.838 3439.054,1904.8c2117.65,3111.033 -327.058,7270.608 -4101.904,6903.717l0.004,0.004Z" style="fill:#fdfdfd;"/><path d="M10710.629,10929.933c-274.062,23.971 -1068.087,113.975 -2021.654,-351.704c-356.683,-174.188 -348.567,-231.583 -475.129,-197.267c-101.642,27.558 -1255.5,340.408 -1272.892,335.525c-53.863,-15.125 73.108,-353.071 232.65,-971.333c70.904,-274.767 135.396,-333.075 45.796,-468.692c-1547.008,-2341.533 100.625,-5633.258 3040.933,-5670.188c3017.308,-37.896 4888.542,3481.638 2882.717,5996.617c-683.971,857.592 -1654.175,1151.625 -1821.254,1202.258c-281.288,85.25 -348.383,84.571 -611.163,124.783l-0.004,0Z" style="fill:#25d366;"/><path d="M8067.338,6108.429c6.338,-29.925 57.2,-270.021 107.342,-366.992c307.696,-595.054 626.575,-510.275 809.833,-499.721c164.142,9.45 152.667,62.562 494.654,869.575c138.879,327.729 95.308,365.413 -245.05,747.542c-94.767,106.4 14.754,288.463 350.946,692.188c518.8,623.012 1227.212,843.083 1259.796,841.829c51.004,-1.962 98.683,-3.796 442.642,-459.529c153.188,-202.971 238.579,-111.062 571.971,48.996c576.521,276.788 678.729,297.446 681.221,435.979c11.446,636.1 -451.746,827.971 -664.646,917.633c-546.929,230.333 -1869.704,-167.5 -2852.433,-1247.662c-1177.283,-1294.004 -959.563,-1931.033 -956.271,-1979.838l-0.004,0Z" style="fill:#fdfdfd;"/></g></g></svg> WhatsApp </a> <span class="programare-hint">Puteti face programarea si prin WhatsApp • acoperire in toata Romania</span> </div> </form> </section> <!-- =================== /PROGRAMARE ====================== --> 
+  </div>
+</form>
+
+<!-- Flatpickr (calendar) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+<script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+
+  </form>
+</section>
+<!-- =================== /PROGRAMARE ====================== -->
+
+
+
+
+
+
+
+
+
+
+          <div class="framedesktopsize-w1728h5149-content4">
+            <div class="framedesktopsize-w1728h5149-contentpage41">
+              <div class="framedesktopsize-w1728h5149-contentpage42">
+                <span class="framedesktopsize-w1728h5149-text46">Bonusuri</span>
+                <img
+                  src="public/line53313-853.svg"
+                  alt="Line53313"
+                  class="framedesktopsize-w1728h5149-line52"
+                />
+                <span class="framedesktopsize-w1728h5149-text47">
+                  <span>MAI MULT DECAT SERVICII.</span>
+                  <br />
+                  <span>PRIMESTI SI BENEFICII.</span>
+                  <br />
+                </span>
+                <img
+                  src="public/exclude3515-6eu.svg"
+                  alt="Exclude3515"
+                  class="framedesktopsize-w1728h5149-exclude1"
+                />
+                <img
+                  src="public/exclude3515-gdkn.svg"
+                  alt="Exclude3515"
+                  class="framedesktopsize-w1728h5149-exclude2"
+                />
+                <img
+                  src="public/loan13515-lgxq-200h.png"
+                  alt="loan13515"
+                  class="framedesktopsize-w1728h5149-loan1"
+                />
+                <img
+                  src="public/store13515-dzz-200h.png"
+                  alt="store13515"
+                  class="framedesktopsize-w1728h5149-store1"
+                />
+                <img
+                  src="public/rectangle173816-x8wr-200h.png"
+                  alt="Rectangle173816"
+                  class="framedesktopsize-w1728h5149-rectangle173"
+                />
+                <img
+                  src="public/rectangle163816-45qo-200h.png"
+                  alt="Rectangle163816"
+                  class="framedesktopsize-w1728h5149-rectangle163"
+                />
+                <span class="framedesktopsize-w1728h5149-text52">
+                  Afla Mai Multe
+                </span>
+                <img
+                  src="public/line93817-anxu.svg"
+                  alt="Line93817"
+                  class="framedesktopsize-w1728h5149-line9"
+                />
+                <span class="framedesktopsize-w1728h5149-text53">4.5</span>
+                <img
+                  src="public/star43817-alsp.svg"
+                  alt="Star43817"
+                  class="framedesktopsize-w1728h5149-star4"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="framedesktopsize-w1728h5149-hero1">
+            <div class="framedesktopsize-w1728h5149-hero2">
+              <div class="framedesktopsize-w1728h5149-herosection">
+                <div class="framedesktopsize-w1728h5149-group5"></div>
+                <div class="framedesktopsize-w1728h5149-group35"></div>
+                <div class="framedesktopsize-w1728h5149-group36"></div>
+                <img
+                  src="public/image1stelementcollumrightareaofherosection125-rg2p-200w.png"
+                  alt="image1stelementcollumrightareaofherosection125"
+                  class="framedesktopsize-w1728h5149-image1stelementcollumrightareaofherosection"
+                />
+                <div
+                  class="framedesktopsize-w1728h5149-frame1stelementcollumrightareaofherosection"
+                >
+                  <span class="framedesktopsize-w1728h5149-text54">
+                    <span>Intervenții</span>
+                    <br />
+                    <span>Rapide</span>
+                  </span>
+                </div>
+                <div
+                  class="framedesktopsize-w1728h5149-frame3thelementcollumrightareaofherosection"
+                >
+                  <span class="framedesktopsize-w1728h5149-text58">
+                    <span>Soluții</span>
+                    <br />
+                    <span>Inteligente</span>
+                  </span>
+                </div>
+                <img
+                  src="public/accesoryaroundmiddleimage141215-c6x7.svg"
+                  alt="accesoryaroundmiddleimage141215"
+                  class="framedesktopsize-w1728h5149-accesoryaroundmiddleimage14"
+                />
+                <img
+                  src="public/accesoryaroundmiddleimage11326-q53.svg"
+                  alt="accesoryaroundmiddleimage11326"
+                  class="framedesktopsize-w1728h5149-accesoryaroundmiddleimage1"
+                />
+                <img
+                  src="public/behindmiddleimage3133-23yp-1000h.png"
+                  alt="behindmiddleimage3133"
+                  class="framedesktopsize-w1728h5149-behindmiddleimage3"
+                />
+                <img
+                  src="public/behindmidleimage21119-g2s-700w.png"
+                  alt="behindmidleimage21119"
+                  class="framedesktopsize-w1728h5149-behindmidleimage2"
+                />
+                <img
+                  src="public/behindmiddleimage1132-bhes-900h.png"
+                  alt="behindmiddleimage1132"
+                  class="framedesktopsize-w1728h5149-behindmiddleimage1"
+                />
+                <span class="framedesktopsize-w1728h5149-text62">
+                  <span>Petrica Iscusitul</span>
+                  <br />
+                  <span></span>
+                </span>
+                <img
+                  src="public/rectangle101126-ja4p-200h.png"
+                  alt="Rectangle101126"
+                  class="framedesktopsize-w1728h5149-rectangle10"
+                />
+                <img
+                  src="public/rectangle91125-8jvt-200h.png"
+                  alt="Rectangle91125"
+                  class="framedesktopsize-w1728h5149-rectangle9"
+                />
+                <img
+                  src="public/rectangle81122-ak47-200h.png"
+                  alt="Rectangle81122"
+                  class="framedesktopsize-w1728h5149-rectangle8"
+                />
+                <a href="tel:+40756929352"
+   class="pi-call-overlay"
+   aria-label="Sună acum la 0756 929 352"></a>
+                <img
+                  src="public/ellipse2134-ptic-200h.png"
+                  alt="Ellipse2134"
+                  class="framedesktopsize-w1728h5149-ellipse2"
+                />
+                <img
+                  src="public/ellipse41327-1k3m-200h.png"
+                  alt="Ellipse41327"
+                  class="framedesktopsize-w1728h5149-ellipse4"
+                />
+                <img
+                  src="public/ellipse3135-0p1r-200h.png"
+                  alt="Ellipse3135"
+                  class="framedesktopsize-w1728h5149-ellipse3"
+                />
+                <img
+                  src="public/ellipse51328-o8bi-200h.png"
+                  alt="Ellipse51328"
+                  class="framedesktopsize-w1728h5149-ellipse5"
+                />
+                <img
+                  src="public/star31350-mvz6.svg"
+                  alt="Star31350"
+                  class="framedesktopsize-w1728h5149-star3"
+                />
+                <img
+                  src="public/ellipse8214-fxt5-200h.png"
+                  alt="Ellipse8214"
+                  class="framedesktopsize-w1728h5149-ellipse8"
+                />
+                <img
+                  src="public/ellipse7213-po6a-200h.png"
+                  alt="Ellipse7213"
+                  class="framedesktopsize-w1728h5149-ellipse7"
+                />
+                <img
+                  src="public/ellipse6212-6pbn-200h.png"
+                  alt="Ellipse6212"
+                  class="framedesktopsize-w1728h5149-ellipse6"
+                />
+                <img
+                  src="public/line112051-vk97.svg"
+                  alt="Line112051"
+                  class="framedesktopsize-w1728h5149-line11"
+                />
+                <div class="framedesktopsize-w1728h5149-group8">
+                  <span class="framedesktopsize-w1728h5149-text66">
+                    <span>Pret</span>
+                    <br />
+                    <span>Corect</span>
+                  </span>
+                </div>
+                <img
+                  src="public/rosegoldfemininecalligraphymonogramlogo4211111-1a4j-200w.png"
+                  alt="RoseGoldFeminineCalligraphyMonogramLogo4211111"
+                  class="framedesktopsize-w1728h5149-rose-gold-feminine-calligraphy-monogram-logo421"
+                />
+                <img
+                  src="public/image3thelementcollumrightareaofherosection1132-t22-200w.png"
+                  alt="image3thelementcollumrightareaofherosection1132"
+                  class="framedesktopsize-w1728h5149-image3thelementcollumrightareaofherosection"
+                />
+                <img
+                  src="public/polygon3215-ykbu.svg"
+                  alt="Polygon3215"
+                  class="framedesktopsize-w1728h5149-polygon3"
+                />
+                <img
+                  src="public/star11338-szh.svg"
+                  alt="Star11338"
+                  class="framedesktopsize-w1728h5149-star1"
+                />
+                <span class="framedesktopsize-w1728h5149-text70">
+                  Prețuri mici, zâmbetul mare
+                </span>
+                <img
+                  src="public/star21349-vca.svg"
+                  alt="Star21349"
+                  class="framedesktopsize-w1728h5149-star2"
+                />
+                <img
+                  src="public/star52050-xrd.svg"
+                  alt="Star52050"
+                  class="framedesktopsize-w1728h5149-star5"
+                />
+                <span class="framedesktopsize-w1728h5149-text71">
+                  <span>Garantie</span>
+                  <br />
+                  <span>Pana la10 ANI</span>
+                </span>
+                <img
+                  src="public/star62050-0aaa.svg"
+                  alt="Star62050"
+                  class="framedesktopsize-w1728h5149-star6"
+                />
+                <span class="framedesktopsize-w1728h5149-text75">
+                  <span>Elecricianul Tau</span>
+                  <br />
+                  <span>De Incredere</span>
+                  <br />
+                  <br />
+                  <span class="framedesktopsize-w1728h5149-text81">Mereu</span>
+                  <br class="framedesktopsize-w1728h5149-text82" />
+                  <span class="framedesktopsize-w1728h5149-text83">
+                    La Datorie
+                  </span>
+                </span>
+                <img
+                  src="public/heropagemiddleimage85-vxnq-1100h.png"
+                  alt="heropagemiddleimage85"
+                  class="framedesktopsize-w1728h5149-heropagemiddleimage"
+                />
+                <img
+                  src="public/accesoryaroundmiddleimage21217-xc7.svg"
+                  alt="accesoryaroundmiddleimage21217"
+                  class="framedesktopsize-w1728h5149-accesoryaroundmiddleimage2"
+                />
+                <img
+                  src="public/accesoryaroundmiddleimage131325-44jp.svg"
+                  alt="accesoryaroundmiddleimage131325"
+                  class="framedesktopsize-w1728h5149-accesoryaroundmiddleimage13"
+                />
+                <span class="framedesktopsize-w1728h5149-text84">
+                  Suna Acum
+                </span>
+              </div>
+            </div>
+          </div>
+          <div class="framedesktopsize-w1728h5149-footer1">
+            <div class="framedesktopsize-w1728h5149-footer2">
+              <div class="framedesktopsize-w1728h5149-footer3">
+                <span class="framedesktopsize-w1728h5149-text85">
+                  Petrica Iscusitul.com©all right reserved
+                </span>
+                <span class="framedesktopsize-w1728h5149-text86">
+                  <span>Petrica</span>
+                  <br />
+                  <span>Iscusitul</span>
+                </span>
+                <span class="framedesktopsize-w1728h5149-text90">Acasa</span>
+                <span class="framedesktopsize-w1728h5149-text91">Facebook</span>
+                <span class="framedesktopsize-w1728h5149-text92">Contact</span>
+                <span class="framedesktopsize-w1728h5149-text93">
+                  Instagram
+                </span>
+                <span class="framedesktopsize-w1728h5149-text94">
+                  Programeaza
+                </span>
+                <span class="framedesktopsize-w1728h5149-text95">Linkedin</span>
+                <span class="framedesktopsize-w1728h5149-text96">Tweeter</span>
+                <span class="framedesktopsize-w1728h5149-text97">
+                  Termeni si conditii
+                </span>
+                <span class="framedesktopsize-w1728h5149-text98">
+                  Quick Links
+                </span>
+                <span class="framedesktopsize-w1728h5149-text99">
+                  Social Media
+                </span>
+                <img
+                  src="public/line103820-v4br.svg"
+                  alt="Line103820"
+                  class="framedesktopsize-w1728h5149-line10"
+                />
+                <img
+                  src="public/icecreamcup32057-a6p-200w.png"
+                  alt="icecreamcup32057"
+                  class="framedesktopsize-w1728h5149-icecreamcup3"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+      </div>
+</div>
+<!-- Buton plutitor Telefon (CTA global) -->
+<!-- CALL FAB -->
+<a class="call-fab" href="tel:+40756929352" aria-label="Sună-l pe Petrică">
+  <!-- lasă SVG-ul tău exact cum e; nu schimbăm culori/gradient în el -->
+  <svg class="call-fab__svg" width="100%" height="100%" viewBox="0 0 85855 60713" xmlns="http://www.w3.org/2000/svg">
+    <g>
+      <g>
+        <circle cx="42917.483" cy="30348.804" r="28551.7" style="fill:#8b96bf;"/>
+        <path d="M44627.621,45541.388c-1141.925,99.879 -4450.363,474.896 -8423.558,-1465.433c-1486.179,-725.783 -1452.363,-964.929 -1979.704,-821.946c-423.508,114.825 -5231.25,1418.367 -5303.717,1398.021c-224.429,-63.021 304.617,-1471.129 969.375,-4047.221c295.433,-1144.863 564.15,-1387.813 190.817,-1952.883c-6445.867,-9756.388 419.271,-23471.908 12670.554,-23625.783c12572.117,-157.9 20368.925,14506.825 12011.321,24985.904c-2849.879,3573.3 -6892.396,4798.438 -7588.558,5009.408c-1172.033,355.208 -1451.596,352.379 -2546.512,519.929l-0.017,0l0,0.004Z" style="fill:#8b96bf;"/>
+      </g>
+      <g>
+        <path d="M24106.728,19808.598c40.983,-575.258 321.951,-4518.872 2938.124,-6583.047c4539.321,-3581.548 6170.574,-353.168 8171.79,2471.295c4473.635,6313.997 2311.738,6941.948 467.611,10374.316c-1332.929,2480.89 4287.371,8593.809 9230.914,11391.296c3370.96,1907.588 5061.568,-4819.408 10825.89,-726.919c5694.151,4042.669 6812.104,4690.555 5455.377,7662.719c-6460.574,14153.068 -36293.103,-7201.965 -37089.705,-24589.659Z" style="fill:#fdfcfc;"/>
+      </g>
+    </g>
+  </svg>
+</a>
+<!-- Buton plutitor WhatsApp (CTA global) -->
+<a class="whatsapp-fab"
+   href="https://wa.me/40756929352?text=Salut%20Petrica!%20Am%20o%20întrebare..."
+   target="_blank" rel="noopener" aria-label="Deschide conversația pe WhatsApp">
+
+  <svg viewBox="0 0 4945 3497" width="100%" height="100%" aria-hidden="true">
+    <g>
+      <circle cx="2472.047" cy="1748.091" r="1644.578" style="fill:#25d366;fill-opacity:1;"/>
+      <path d="M2360.783,2801.803c-10.292,-1.474 -101.35,-14.52 -128.219,-21.187c-223.603,-55.483 -236.606,-109.249 -292.478,-95.391c-141.215,35.027 -139.604,39.471 -281.183,73.918c-140.867,34.274 -242.261,69.231 -250.699,59.764c-6.252,-7.015 130.838,-478.709 142.773,-537.124c4.163,-20.375 -40.833,-54.527 -94.173,-230.087c-210.759,-693.676 334.749,-1398.427 1063.062,-1363.938c75.397,3.57 531.322,25.161 825.373,457.152c508.236,746.648 -78.494,1744.946 -984.457,1656.892Z" style="fill:#fdfdfd;"/>
+      <path d="M2570.551,2623.184c-65.775,5.753 -256.341,27.354 -485.197,-84.409c-85.604,-41.805 -83.656,-55.58 -114.031,-47.344c-24.394,6.614 -301.32,81.698 -305.494,80.526c-12.927,-3.63 17.546,-84.737 55.836,-233.12c17.017,-65.944 32.495,-79.938 10.991,-112.486c-371.282,-561.968 24.15,-1351.982 729.824,-1360.845c724.154,-9.095 1173.25,835.593 691.852,1439.188c-164.153,205.822 -397.002,276.39 -437.101,288.542c-67.509,20.46 -83.612,20.297 -146.679,29.948Z" style="fill:#25d366;"/>
+      <path d="M1936.161,1466.023c1.521,-7.182 13.728,-64.805 25.762,-88.078c73.847,-142.813 150.378,-122.466 194.36,-119.933c39.394,2.268 36.64,15.015 118.717,208.698c33.331,78.655 22.874,87.699 -58.812,179.41c-22.744,25.536 3.541,69.231 84.227,166.125c124.512,149.523 294.531,202.34 302.351,202.039c12.241,-0.471 23.684,-0.911 106.234,-110.287c36.765,-48.713 57.259,-26.655 137.273,11.759c138.365,66.429 162.895,71.387 163.493,104.635c2.747,152.664 -108.419,198.713 -159.515,220.232c-131.263,55.28 -448.729,-40.2 -684.584,-299.439c-282.548,-310.561 -230.295,-463.448 -229.505,-475.161Z" style="fill:#fdfdfd;"/>
+    </g>
+  </svg>
+</a>
+  </body>
+</html>

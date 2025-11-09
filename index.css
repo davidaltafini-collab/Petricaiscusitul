@@ -1,0 +1,2339 @@
+.framedesktopsize-w1728h5149-container1 {
+  width: 100%;
+  display: flex;
+  overflow: auto;
+  min-height: 100vh;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+}
+ 
+.framedesktopsize-w1728h5149-framedesktopsize-w1728h5149 {
+  width: 100%;
+  height: 5149px;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-radius: 0px;
+  background-color: rgba(0, 67, 126, 1);
+}
+ 
+.framedesktopsize-w1728h5149-header1 {
+  top: 29px;
+  left: 60px;
+  width: 1593px;
+  height: 132px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.framedesktopsize-w1728h5149-header2 {
+  gap: 10px;
+  top: 0px;
+  left: 0px;
+  width: 1593px;
+  height: 132px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.framedesktopsize-w1728h5149-header3 {
+  top: 0px;
+  left: 0px;
+  width: 1593px;
+  height: 132px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 1;
+}
+ 
+.framedesktopsize-w1728h5149-group14 {
+  top: 45px;
+  left: 1562px;
+  width: 31px;
+  height: 17.000001907348633px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 1;
+}
+ 
+.framedesktopsize-w1728h5149-line1 {
+  top: 0px;
+  left: 0px;
+  width: 31px;
+  height: 1px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-line2 {
+  top: 17px;
+  left: 11px;
+  width: 20px;
+  height: 1px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-headerlogo {
+  top: 0px;
+  left: 0px;
+  width: 110px;
+  height: 132px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-text10 {
+  top: 42px;
+  left: 943px;
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  position: absolute;
+  font-size: 28px;
+  font-style: ExtraBold;
+  text-align: left;
+  font-family: Alegreya Sans;
+  font-weight: 800;
+  line-height: 84.05796885490417%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-pageselectionheader1 {
+  top: 42px;
+  left: 586px;
+  width: 66px;
+  height: 24px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 1;
+}
+ 
+.framedesktopsize-w1728h5149-text11 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  position: absolute;
+  font-size: 28px;
+  font-style: ExtraBold;
+  text-align: left;
+  font-family: Alegreya Sans;
+  font-weight: 800;
+  line-height: 84.05796885490417%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-pageselectionheader2 {
+  top: 42px;
+  left: 754px;
+  width: 87px;
+  height: 24px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 1;
+}
+ 
+.framedesktopsize-w1728h5149-text12 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  position: absolute;
+  font-size: 28px;
+  font-style: ExtraBold;
+  text-align: left;
+  font-family: Alegreya Sans;
+  font-weight: 800;
+  line-height: 84.05796885490417%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-content1 {
+  top: 1357px;
+  left: 84px;
+  width: 1645px;
+  height: 667px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.framedesktopsize-w1728h5149-contentpage11 {
+  gap: 10px;
+  top: 0px;
+  left: 0px;
+  width: 1645px;
+  height: 667px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.framedesktopsize-w1728h5149-contentpage12 {
+  top: 0px;
+  left: 0px;
+  width: 1645px;
+  height: 667px;
+  display: flex;
+  position: absolute;
+  align-items: center;
+  flex-shrink: 1;
+  justify-content: center;
+}
+ 
+.framedesktopsize-w1728h5149-ellipse12 {
+  top: 0px;
+  left: 0px;
+  width: 667px;
+  height: 667px;
+  opacity: 0.86;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-ellipse11 {
+  top: 39px;
+  left: 0px;
+  width: 628px;
+  height: 628px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-ellipse10 {
+  top: 82px;
+  left: 1px;
+  width: 585px;
+  height: 585px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-rose-gold-feminine-calligraphy-monogram-logo411 {
+  top: -22px;
+  left: -130px;
+  width: 943px;
+  height: 886px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-text13 {
+  top: 76px;
+  left: 866px;
+  color: rgb(255, 255, 255);
+  height: auto;
+  position: absolute;
+  font-size: 138px;
+  font-style: Black;
+  text-align: left;
+  font-family: Alegreya Sans;
+  font-weight: 900;
+  line-height: 93.4783%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-ellipse14 {
+  left: 849px;
+  width: 156px;
+  bottom: 14px;
+  height: 156px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-ellipse131 {
+  top: 502px;
+  left: 882px;
+  width: 90px;
+  height: 90px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-rectangle171 {
+  right: 132px;
+  width: 309px;
+  bottom: 80px;
+  height: 86px;
+  position: absolute;
+  box-shadow: 5px 5px 10px 0px rgba(0, 0, 0, 0.2);
+  border-radius: 41px;
+}
+ 
+.framedesktopsize-w1728h5149-rectangle161 {
+  right: 135px;
+  width: 303px;
+  bottom: 83px;
+  height: 80px;
+  position: absolute;
+  border-radius: 41px;
+}
+ 
+.framedesktopsize-w1728h5149-text17 {
+  top: 362px;
+  left: 866px;
+  color: rgba(255, 255, 255, 0.75);
+  width: 690px;
+  height: auto;
+  position: absolute;
+  font-size: 28px;
+  font-style: Bold;
+  text-align: left;
+  font-family: Alegreya Sans;
+  font-weight: 700;
+  line-height: 114.99999761581421%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-text21 {
+  top: 19px;
+  left: 873px;
+  color: rgb(255, 255, 255);
+  height: auto;
+  position: absolute;
+  font-size: 38px;
+  font-style: ExtraBold;
+  text-align: left;
+  font-family: "Alegreya Sans";
+  font-weight: 800;
+  line-height: 93.4783%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-line3 {
+  top: 64px;
+  left: 873px;
+  width: 293px;
+  height: var(--dl-layout-size-xsmall);
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-line4 {
+  top: 64px;
+  left: 1099px;
+  width: 16px;
+  height: 1px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-polygon4 {
+  top: 521px;
+  left: 907px;
+  width: 51px;
+  height: 51px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-text22 {
+  top: 513px;
+  color: rgb(255, 255, 255);
+  right: 152px;
+  height: auto;
+  position: absolute;
+  font-size: 56px;
+  font-style: Black;
+  text-align: left;
+  font-family: "Alegreya Sans";
+  font-weight: 900;
+  line-height: 93.4783%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-vector6 {
+  top: 111px;
+  left: 608px;
+  width: 224px;
+  height: 40px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-ellipse132 {
+  top: 140px;
+  left: 686px;
+  width: 9px;
+  height: 9px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-ellipse133 {
+  top: 181px;
+  left: 770px;
+  width: 9px;
+  height: 9px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-vector7 {
+  top: 175px;
+  left: 691px;
+  width: 92px;
+  height: 16px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-container2 {
+  flex: 0 0 auto;
+  width: 1602px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+}
+ 
+.framedesktopsize-w1728h5149-container3 {
+  flex: 0 0 auto;
+  width: 1602px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+}
+ 
+.framedesktopsize-w1728h5149-container4 {
+  flex: 0 0 auto;
+  width: 1602px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+}
+ 
+.framedesktopsize-w1728h5149-container5 {
+  flex: 0 0 auto;
+  width: 1602px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+}
+ 
+.framedesktopsize-w1728h5149-container6 {
+  flex: 0 0 auto;
+  width: 1602px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+}
+ 
+.framedesktopsize-w1728h5149-container7 {
+  flex: 0 0 auto;
+  width: 1602px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+}
+ 
+.framedesktopsize-w1728h5149-content2 {
+  top: 2186px;
+  left: 78px;
+  width: 1602px;
+  height: 657px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.framedesktopsize-w1728h5149-contentpage21 {
+  gap: 10px;
+  top: 0px;
+  left: 0px;
+  width: 1602px;
+  height: 657px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.framedesktopsize-w1728h5149-contentpage22 {
+  top: 0px;
+  left: 0px;
+  width: 100%;
+  height: 657px;
+  display: flex;
+  overflow: visible;
+  position: absolute;
+  max-width: 100%;
+  min-width: 100%;
+  align-items: flex-end;
+  flex-shrink: 1;
+  justify-content: center;
+}
+ 
+.framedesktopsize-w1728h5149-ellipse15 {
+  top: 76px;
+  left: 1179px;
+  width: 423px;
+  height: 423px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-ellipse16 {
+  top: 75px;
+  left: 687px;
+  width: 423px;
+  height: 423px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-rectangle21 {
+  top: 134px;
+  left: 751px;
+  width: 290px;
+  height: 303px;
+  position: absolute;
+  border-radius: 37px;
+}
+ 
+.framedesktopsize-w1728h5149-rectangle22 {
+  top: 138px;
+  left: 1247px;
+  width: 290px;
+  height: 303px;
+  position: absolute;
+  border-radius: 37px;
+}
+ 
+.framedesktopsize-w1728h5149-rectangle20 {
+  top: 152px;
+  left: 751px;
+  width: 272px;
+  height: 285px;
+  position: absolute;
+  border-radius: 37px;
+}
+ 
+.framedesktopsize-w1728h5149-rectangle23 {
+  top: 156px;
+  left: 1247px;
+  width: 272px;
+  height: 285px;
+  position: absolute;
+  border-radius: 37px;
+}
+ 
+.framedesktopsize-w1728h5149-rectangle19 {
+  top: 182px;
+  left: 751px;
+  width: 244px;
+  height: 255px;
+  position: absolute;
+  border-radius: 37px;
+}
+ 
+.framedesktopsize-w1728h5149-group27 {
+  top: 44px;
+  left: 6px;
+  width: 264px;
+  height: 50px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 1;
+}
+ 
+.framedesktopsize-w1728h5149-text23 {
+  left: 3px;
+  color: rgba(255, 255, 255, 1);
+  bottom: 4px;
+  height: auto;
+  position: absolute;
+  font-size: 38px;
+  font-style: Black;
+  text-align: left;
+  font-family: Alegreya Sans;
+  font-weight: 900;
+  line-height: 93.478262424469%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-line51 {
+  right: -3px;
+  width: 264px;
+  bottom: -27px;
+  height: var(--dl-layout-size-xsmall);
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-rectangle172 {
+  left: 40px;
+  width: 454px;
+  bottom: -45px;
+  height: 96px;
+  position: absolute;
+  box-shadow: 5px 5px 10px 0px rgba(45, 35, 35, 0.21);
+  border-radius: 50px;
+}
+ 
+.framedesktopsize-w1728h5149-rectangle162 {
+  left: 43px;
+  width: 449px;
+  bottom: -42px;
+  height: 91px;
+  position: absolute;
+  border-radius: 41px;
+}
+ 
+.framedesktopsize-w1728h5149-text24 {
+  left: 56px;
+  color: rgb(255, 255, 255);
+  bottom: -22px;
+  height: auto;
+  position: absolute;
+  font-size: 64px;
+  font-style: Black;
+  text-align: left;
+  font-family: "Alegreya Sans";
+  font-weight: 900;
+  line-height: 93.4783%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-rectangle24 {
+  top: 186px;
+  left: 1247px;
+  width: 244px;
+  height: 255px;
+  position: absolute;
+  border-radius: 37px;
+}
+ 
+.framedesktopsize-w1728h5149-rose-gold-feminine-calligraphy-monogram-logo481 {
+  top: -325px;
+  right: -26px;
+  width: 1460px;
+  height: 1334px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-text25 {
+  top: 498px;
+  left: 1265px;
+  color: rgb(255, 255, 255);
+  height: auto;
+  position: absolute;
+  font-size: 64px;
+  font-style: ExtraBold;
+  text-align: left;
+  font-family: "Alegreya Sans";
+  font-weight: 800;
+  line-height: 115%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-text26 {
+  top: 455px;
+  left: 6px;
+  color: rgba(255, 255, 255, 0.75);
+  width: 636px;
+  height: auto;
+  position: absolute;
+  font-size: 28px;
+  font-style: Bold;
+  text-align: left;
+  font-family: "Alegreya Sans";
+  font-weight: 700;
+  line-height: 115%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-text27 {
+  top: 180px;
+  left: 1px;
+  color: rgb(255, 255, 255);
+  height: auto;
+  position: absolute;
+  font-size: 138px;
+  font-style: Black;
+  text-align: left;
+  font-family: Alegreya Sans;
+  font-weight: 900;
+  line-height: 37.4783%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-text28 {
+  font-size: 64px;
+  line-height: 85%;
+}
+ 
+.framedesktopsize-w1728h5149-text29 {
+  font-size: 64px;
+  line-height: 85%;
+}
+ 
+.framedesktopsize-w1728h5149-text30 {
+  font-size: 64px;
+  line-height: 85%;
+}
+ 
+.framedesktopsize-w1728h5149-text31 {
+  font-size: 64px;
+  line-height: 80%;
+}
+ 
+.framedesktopsize-w1728h5149-text32 {
+  line-height: 80%;
+}
+ 
+.framedesktopsize-w1728h5149-text33 {
+  font-size: 64px;
+  line-height: 80%;
+}
+ 
+.framedesktopsize-w1728h5149-text35 {
+  top: 169px;
+  left: -1px;
+  color: rgb(255, 255, 255);
+  height: auto;
+  position: absolute;
+  font-size: 138px;
+  font-style: Black;
+  text-align: left;
+  font-family: Alegreya Sans;
+  font-weight: 900;
+  line-height: 93.4783%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-text36 {
+  line-height: 85%;
+}
+ 
+.framedesktopsize-w1728h5149-text38 {
+  left: 811px;
+  color: rgba(255, 255, 255, 1);
+  bottom: 72px;
+  height: auto;
+  position: absolute;
+  font-size: 64px;
+  font-style: ExtraBold;
+  text-align: left;
+  font-family: Alegreya Sans;
+  font-weight: 800;
+  line-height: 114.99999761581421%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-text39 {
+  top: 530px;
+  left: 1108px;
+  color: rgba(255, 255, 255, 0.75);
+  height: auto;
+  position: absolute;
+  font-size: 28px;
+  font-style: Bold;
+  text-align: left;
+  font-family: Alegreya Sans;
+  font-weight: 700;
+  line-height: 114.99999761581421%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-rose-gold-feminine-calligraphy-monogram-logo482 {
+  top: 1793px;
+  left: 790px;
+  width: 953px;
+  height: 1429px;
+  position: absolute;
+  border-color: var(--dl-color-theme-neutral-dark);
+  border-width: 0px;
+}
+ 
+.framedesktopsize-w1728h5149-content3 {
+  top: 3051px;
+  left: 41px;
+  width: 1687px;
+  height: 889px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.framedesktopsize-w1728h5149-contentpage31 {
+  gap: 10px;
+  top: 0px;
+  left: 0px;
+  width: 1687px;
+  height: 889px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.framedesktopsize-w1728h5149-contentpage32 {
+  top: 0px;
+  left: 0px;
+  width: 2088.60595703125px;
+  height: 889px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 1;
+}
+ 
+.framedesktopsize-w1728h5149-text40 {
+  top: 857px;
+  left: 551px;
+  color: rgba(255, 255, 255, 0.75);
+  width: 636px;
+  height: auto;
+  position: absolute;
+  font-size: 28px;
+  font-style: Bold;
+  text-align: left;
+  font-family: Alegreya Sans;
+  font-weight: 700;
+  line-height: 114.99999761581421%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-deliciousicecreamstudio2321506966061 {
+  top: 0px;
+  left: 442px;
+  width: 1340px;
+  height: 884px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-text41 {
+  top: 125px;
+  color: rgb(255, 255, 255);
+  width: 912px;
+  height: auto;
+  position: absolute;
+  font-size: 128px;
+  font-style: Black;
+  text-align: left;
+  font-family: "Alegreya Sans";
+  font-weight: 900;
+  line-height: 93.4783%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-text42 {
+  top: 20px;
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  position: absolute;
+  font-size: 58px;
+  font-style: Black;
+  text-align: left;
+  font-family: Alegreya Sans;
+  font-weight: 900;
+  line-height: 93.478262424469%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-line8 {
+  top: 86px;
+  left: 0px;
+  width: 414px;
+  height: var(--dl-layout-size-xsmall);
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-text43 {
+  top: 698px;
+  left: 11px;
+  color: rgb(255, 255, 255);
+  height: auto;
+  position: absolute;
+  font-size: 48px;
+  font-style: Black;
+  text-align: center;
+  font-family: "Alegreya Sans";
+  font-weight: 900;
+  line-height: 93.4783%;
+  font-stretch: normal;
+  text-decoration: underline;
+}
+ 
+.framedesktopsize-w1728h5149-polygon5 {
+  top: 704px;
+  left: 437px;
+  width: 68px;
+  height: 38px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-content4 {
+  top: 4040px;
+  left: 87px;
+  width: 1554px;
+  height: 444px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.framedesktopsize-w1728h5149-contentpage41 {
+  gap: 10px;
+  top: 0px;
+  left: 0px;
+  width: 1554px;
+  height: 444px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.framedesktopsize-w1728h5149-contentpage42 {
+  top: 0px;
+  left: 0px;
+  width: 1554px;
+  height: 444px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 1;
+}
+ 
+.framedesktopsize-w1728h5149-text46 {
+  left: 23px;
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  position: absolute;
+  font-size: 38px;
+  font-style: Black;
+  text-align: left;
+  font-family: Alegreya Sans;
+  font-weight: 900;
+  line-height: 93.478262424469%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-line52 {
+  top: 47px;
+  left: 23px;
+  width: 145px;
+  height: var(--dl-layout-size-xsmall);
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-text47 {
+  top: 89px;
+  left: 760px;
+  color: rgb(255, 255, 255);
+  width: 794px;
+  height: auto;
+  position: absolute;
+  font-size: 64px;
+  font-style: Black;
+  text-align: left;
+  font-family: Alegreya Sans;
+  font-weight: 900;
+  line-height: 93.4783%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-exclude1 {
+  top: 89px;
+  left: 0px;
+  width: 283px;
+  height: 314px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-exclude2 {
+  top: 92px;
+  left: 361px;
+  width: 283px;
+  height: 314px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-loan1 {
+  top: 160px;
+  left: 111px;
+  width: 60px;
+  height: 60px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-store1 {
+  top: 160px;
+  left: 472px;
+  width: 60px;
+  height: 60px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-rectangle173 {
+  left: 760px;
+  width: 326px;
+  bottom: 0px;
+  height: 122px;
+  position: absolute;
+  border-radius: 41px;
+}
+ 
+.framedesktopsize-w1728h5149-rectangle163 {
+  left: 760px;
+  width: 303px;
+  bottom: 0px;
+  height: 122px;
+  position: absolute;
+  border-radius: 41px;
+}
+ 
+.framedesktopsize-w1728h5149-text52 {
+  top: 365px;
+  left: 807px;
+  color: rgb(226, 56, 136);
+  height: auto;
+  position: absolute;
+  font-size: 38px;
+  font-style: Black;
+  text-align: left;
+  font-family: "Alegreya Sans";
+  font-weight: 900;
+  line-height: 93.4783%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-line9 {
+  top: 351px;
+  left: 1157px;
+  width: 64px;
+  height: 1px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-text53 {
+  top: 356px;
+  left: 1209px;
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  position: absolute;
+  font-size: 48px;
+  font-style: Black;
+  text-align: left;
+  font-family: Alegreya Sans;
+  font-weight: 900;
+  line-height: 93.478262424469%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-star4 {
+  top: 355px;
+  left: 1283px;
+  width: 46px;
+  height: 46px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-hero1 {
+  gap: 10px;
+  top: 117px;
+  left: 42px;
+  width: 1668px;
+  height: 1069.5291748046875px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.framedesktopsize-w1728h5149-hero2 {
+  top: 0px;
+  left: 0px;
+  width: 1668px;
+  height: 1069.5291748046875px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.framedesktopsize-w1728h5149-herosection {
+  top: 0px;
+  left: 0px;
+  width: 1668px;
+  height: 1069.5291748046875px;
+  display: flex;
+  position: absolute;
+  align-items: flex-end;
+  flex-shrink: 1;
+  justify-content: flex-start;
+}
+ 
+.framedesktopsize-w1728h5149-group5 {
+  top: 124px;
+  left: 1290px;
+  width: 378px;
+  border: 0px dashed rgba(120, 120, 120, 0.4);
+  height: 205px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 1;
+}
+ 
+.framedesktopsize-w1728h5149-group35 {
+  top: 782px;
+  left: 1290px;
+  width: 378px;
+  border: 0px dashed rgba(120, 120, 120, 0.4);
+  height: 205px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 1;
+}
+ 
+.framedesktopsize-w1728h5149-group36 {
+  top: 451px;
+  left: 1290px;
+  width: 378px;
+  border: 0px dashed rgba(120, 120, 120, 0.4);
+  height: 205px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 1;
+}
+ 
+.framedesktopsize-w1728h5149-image1stelementcollumrightareaofherosection {
+  top: 130px;
+  left: 1273px;
+  width: 186px;
+  height: 194px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-frame1stelementcollumrightareaofherosection {
+  top: 173px;
+  left: 1443px;
+  width: 186px;
+  height: 108px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 1;
+}
+ 
+.framedesktopsize-w1728h5149-text54 {
+  color: rgba(255, 255, 255, 1);
+  width: 186px;
+  height: auto;
+  position: absolute;
+  font-size: 40px;
+  font-style: Black;
+  text-align: center;
+  font-family: Alegreya Sans;
+  font-weight: 900;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-frame3thelementcollumrightareaofherosection {
+  top: 836px;
+  left: 1443px;
+  width: 192px;
+  height: 96px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 1;
+}
+ 
+.framedesktopsize-w1728h5149-text58 {
+  color: rgba(255, 255, 255, 1);
+  width: 192px;
+  height: auto;
+  position: absolute;
+  font-size: 40px;
+  font-style: Black;
+  text-align: center;
+  font-family: Alegreya Sans;
+  font-weight: 900;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-accesoryaroundmiddleimage14 {
+  top: 85px;
+  left: 910px;
+  width: 346px;
+  height: 64px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-accesoryaroundmiddleimage1 {
+  left: 260px;
+  width: 143px;
+  bottom: 71px;
+  height: 88px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-behindmiddleimage3 {
+  top: 102px;
+  left: 467px;
+  width: 655px;
+  height: 903px;
+  position: absolute;
+  border-radius: 305px 350px 50px 50px;
+}
+ 
+.framedesktopsize-w1728h5149-behindmidleimage2 {
+  top: 138px;
+  left: 467px;
+  width: 629px;
+  height: 867px;
+  position: absolute;
+  border-radius: 350px 350px 50px 50px;
+}
+ 
+.framedesktopsize-w1728h5149-behindmiddleimage1 {
+  top: 183px;
+  left: 467px;
+  width: 597px;
+  height: 822px;
+  position: absolute;
+  border-radius: 300px 300px 50px 50px;
+}
+ 
+.framedesktopsize-w1728h5149-text62 {
+  top: 189px;
+  left: 15px;
+  color: rgba(254, 216, 33, 1);
+  width: 467px;
+  height: auto;
+  position: absolute;
+  font-size: 96px;
+  font-style: Black;
+  text-align: left;
+  font-family: Alegreya Sans;
+  font-weight: 900;
+  line-height: 84.97199416160583%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-rectangle10 {
+  top: 753px;
+  left: 0px;
+  width: 338px;
+  height: 65px;
+  position: absolute;
+  border-radius: 38px;
+}
+ 
+.framedesktopsize-w1728h5149-rectangle9 {
+  top: 751px;
+  left: -4px;
+  width: 334px;
+  height: 70px;
+  position: absolute;
+  border-radius: 38px;
+  padding-right: var(--dl-layout-space-halfunit);
+}
+ 
+.framedesktopsize-w1728h5149-rectangle8 {
+  top: 753px;
+  left: 0px;
+  width: 318px;
+  height: 65px;
+  position: absolute;
+  box-shadow: 5px 5px 10px 0px rgba(41, 10, 18, 0.42);
+  border-radius: 38px;
+}
+ 
+.framedesktopsize-w1728h5149-ellipse2 {
+  top: 147px;
+  left: 1172px;
+  width: 11px;
+  height: 9px;
+  position: absolute;
+  padding-right: 1px;
+}
+ 
+.framedesktopsize-w1728h5149-ellipse4 {
+  left: 348px;
+  width: 12px;
+  bottom: 23px;
+  height: 12px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-ellipse3 {
+  top: 145px;
+  left: 1048px;
+  width: 7px;
+  height: 7px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-ellipse5 {
+  left: 384px;
+  width: 13px;
+  bottom: 135px;
+  height: 13px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-star3 {
+  top: 167.5789794921875px;
+  left: 325px;
+  width: 71px;
+  height: 71px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-ellipse8 {
+  top: 753px;
+  left: 349px;
+  width: 82px;
+  height: 65px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-ellipse7 {
+  top: 750px;
+  left: 344px;
+  width: 74px;
+  height: 72px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-ellipse6 {
+  top: 753px;
+  left: 349px;
+  width: 65px;
+  height: 65px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-line11 {
+  top: 576px;
+  left: 4px;
+  width: 360px;
+  height: var(--dl-layout-size-xsmall);
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-group8 {
+  top: 502px;
+  left: 1459px;
+  width: 154px;
+  height: 96px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 1;
+}
+ 
+.framedesktopsize-w1728h5149-text66 {
+  color: rgba(255, 255, 255, 1);
+  width: 154px;
+  height: auto;
+  position: absolute;
+  font-size: 40px;
+  font-style: Black;
+  text-align: center;
+  font-family: Alegreya Sans;
+  font-weight: 900;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-rose-gold-feminine-calligraphy-monogram-logo421 {
+  top: 462px;
+  left: 1305px;
+  width: 151px;
+  height: 183px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-image3thelementcollumrightareaofherosection {
+  top: 790px;
+  left: 1314px;
+  width: 103px;
+  height: 184px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-polygon3 {
+  top: 769px;
+  left: 367px;
+  width: 33px;
+  height: 33px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-star1 {
+  top: 170px;
+  left: 420px;
+  width: 175px;
+  height: 175px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-text70 {
+  top: 200px;
+  left: 430px;
+  color: rgba(255, 255, 255, 1);
+  width: 153px;
+  height: auto;
+  position: absolute;
+  font-size: 32px;
+  font-style: Black;
+  text-align: center;
+  font-family: Alegreya Sans;
+  font-weight: 900;
+  line-height: 84.05796885490417%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-star2 {
+  top: 309px;
+  left: 363px;
+  width: 99px;
+  height: 99px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-star5 {
+  top: 693px;
+  left: 1035px;
+  width: 198px;
+  height: 198px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-text71 {
+  top: 741px;
+  left: 1062px;
+  color: rgba(255, 255, 255, 1);
+  width: 142px;
+  height: auto;
+  position: absolute;
+  font-size: 36px;
+  font-style: Black;
+  text-align: center;
+  font-family: Alegreya Sans;
+  font-weight: 900;
+  line-height: 84.05796885490417%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-star6 {
+  left: 1161px;
+  width: 121px;
+  bottom: 54px;
+  height: 121px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-text75 {
+  top: 442px;
+  left: 2px;
+  color: rgb(255, 255, 255);
+  width: 467px;
+  height: auto;
+  position: absolute;
+  font-size: 64px;
+  font-style: ExtraBold;
+  text-align: left;
+  font-family: Alegreya Sans;
+  font-weight: 800;
+  line-height: 84.058%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-text81 {
+  font-size: 48px;
+}
+ 
+.framedesktopsize-w1728h5149-text82 {
+  font-size: 48px;
+}
+ 
+.framedesktopsize-w1728h5149-text83 {
+  font-size: 48px;
+}
+ 
+.framedesktopsize-w1728h5149-heropagemiddleimage {
+  top: 6px;
+  left: 494px;
+  width: 676px;
+  height: 1005px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-accesoryaroundmiddleimage2 {
+  top: 146px;
+  left: 990px;
+  width: 292px;
+  height: 50px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-accesoryaroundmiddleimage13 {
+  left: 351px;
+  width: 79px;
+  bottom: 29px;
+  height: 92px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-text84 {
+  top: 746px;
+  left: 15px;
+  color: rgb(255, 255, 255);
+  width: 321px;
+  height: auto;
+  position: absolute;
+  font-size: 64px;
+  font-style: Bold;
+  text-align: left;
+  font-family: "Alegreya Sans";
+  font-weight: 700;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-footer1 {
+  top: 4655px;
+  left: 0px;
+  width: 1728px;
+  height: 494px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.framedesktopsize-w1728h5149-footer2 {
+  gap: 10px;
+  top: 0px;
+  left: 0px;
+  width: 1728px;
+  height: 494px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.framedesktopsize-w1728h5149-footer3 {
+  top: 0px;
+  left: 0px;
+  width: 1728px;
+  height: 494px;
+  border-radius: none;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 1;
+  background-color: rgba(0, 54, 96, 1);
+}
+ 
+.framedesktopsize-w1728h5149-text85 {
+  top: 422px;
+  left: 631px;
+  color: rgba(255, 255, 255, 0.75);
+  width: 466px;
+  height: auto;
+  position: absolute;
+  font-size: 28px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Alegreya Sans;
+  font-weight: 500;
+  line-height: 84.05796885490417%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-text86 {
+  top: 108px;
+  left: 186px;
+  color: rgba(255, 255, 255, 0.75);
+  width: 105px;
+  height: auto;
+  position: absolute;
+  font-size: 28px;
+  font-style: ExtraBold;
+  text-align: left;
+  font-family: Alegreya Sans;
+  font-weight: 800;
+  line-height: 84.05796885490417%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-text90 {
+  top: 147px;
+  left: 662px;
+  color: rgba(255, 255, 255, 0.75);
+  height: auto;
+  position: absolute;
+  font-size: 24px;
+  font-style: Bold;
+  text-align: left;
+  font-family: Alegreya Sans;
+  font-weight: 700;
+  line-height: 112.00000047683716%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-text91 {
+  top: 147px;
+  left: 882px;
+  color: rgba(255, 255, 255, 0.75);
+  height: auto;
+  position: absolute;
+  font-size: 24px;
+  font-style: Bold;
+  text-align: left;
+  font-family: Alegreya Sans;
+  font-weight: 700;
+  line-height: 112.00000047683716%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-text92 {
+  top: 183px;
+  left: 662px;
+  color: rgba(255, 255, 255, 0.75);
+  height: auto;
+  position: absolute;
+  font-size: 24px;
+  font-style: Bold;
+  text-align: left;
+  font-family: Alegreya Sans;
+  font-weight: 700;
+  line-height: 112.00000047683716%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-text93 {
+  top: 183px;
+  left: 882px;
+  color: rgba(255, 255, 255, 0.75);
+  height: auto;
+  position: absolute;
+  font-size: 24px;
+  font-style: Bold;
+  text-align: left;
+  font-family: Alegreya Sans;
+  font-weight: 700;
+  line-height: 112.00000047683716%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-text94 {
+  top: 219px;
+  left: 662px;
+  color: rgba(255, 255, 255, 0.75);
+  height: auto;
+  position: absolute;
+  font-size: 24px;
+  font-style: Bold;
+  text-align: left;
+  font-family: Alegreya Sans;
+  font-weight: 700;
+  line-height: 112.00000047683716%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-text95 {
+  top: 219px;
+  left: 882px;
+  color: rgba(255, 255, 255, 0.75);
+  height: auto;
+  position: absolute;
+  font-size: 24px;
+  font-style: Bold;
+  text-align: left;
+  font-family: Alegreya Sans;
+  font-weight: 700;
+  line-height: 112.00000047683716%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-text96 {
+  top: 255px;
+  left: 882px;
+  color: rgba(255, 255, 255, 0.75);
+  height: auto;
+  position: absolute;
+  font-size: 24px;
+  font-style: Bold;
+  text-align: left;
+  font-family: Alegreya Sans;
+  font-weight: 700;
+  line-height: 112.00000047683716%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-text97 {
+  top: 255px;
+  left: 662px;
+  color: rgba(255, 255, 255, 0.75);
+  height: auto;
+  position: absolute;
+  font-size: 24px;
+  font-style: Bold;
+  text-align: left;
+  font-family: Alegreya Sans;
+  font-weight: 700;
+  line-height: 112.00000047683716%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-text98 {
+  top: 92px;
+  left: 662px;
+  color: rgba(255, 255, 255, 0.75);
+  height: auto;
+  position: absolute;
+  font-size: 28px;
+  font-style: ExtraBold;
+  text-align: left;
+  font-family: Alegreya Sans;
+  font-weight: 800;
+  line-height: 112.00000047683716%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-text99 {
+  top: 92px;
+  left: 882px;
+  color: rgba(255, 255, 255, 0.75);
+  height: auto;
+  position: absolute;
+  font-size: 28px;
+  font-style: ExtraBold;
+  text-align: left;
+  font-family: Alegreya Sans;
+  font-weight: 800;
+  line-height: 112.00000047683716%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.framedesktopsize-w1728h5149-line10 {
+  top: 370px;
+  left: 566px;
+  width: 596px;
+  height: 1px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-icecreamcup3 {
+  top: 54px;
+  left: 67px;
+  width: 110px;
+  height: 132px;
+  position: absolute;
+}
+ 
+.framedesktopsize-w1728h5149-link {
+  display: contents;
+}
+ 
+.framedesktopsize-w1728h5149-container8 {
+  right: 50px;
+  border: 1px solid #ffffff5c;
+  bottom: 30px;
+  display: flex;
+  z-index: 22;
+  position: fixed;
+  box-shadow: 5px 5px 10px 0px rgba(31, 31, 31, 0.4);
+  min-height: auto;
+  align-items: center;
+  padding-top: 8px;
+  padding-left: 12px;
+  border-radius: 8px;
+  padding-right: 12px;
+  padding-bottom: 8px;
+  backdrop-filter: blur(6px);
+  background-color: rgba(41, 41, 41, 0.41);
+}
+ 
+.framedesktopsize-w1728h5149-icon1 {
+  width: 24px;
+  margin-right: 4px;
+}
+ 
+.framedesktopsize-w1728h5149-text100 {
+  color: white;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 24px;
+}
+/* ===== PROGRAMARE – integrat cu layoutul TeleportHQ ===== */
+.pi-programare{
+  position: absolute;
+  left: 87px;
+  top: 4040px;              /* exact pe locul unde începea înainte „Bonusuri” */
+  width: 1554px;
+  height: 520px;            /* înălțime fixă, ca să calculăm pozițiile următoare */
+  padding: 32px 28px;
+  background:#0B4E7E;
+  color:#fff;
+  border-radius:16px;
+  box-shadow:0 6px 20px rgba(0,0,0,.25);
+  z-index:5;
+  box-sizing:border-box;
+}
+
+/* tipografie + form */
+.programare-title{
+  font-family: "Alegreya Sans";
+  font-weight: 900;
+  font-size: 64px;
+  line-height: .95;
+  margin: 0 0 14px;
+}
+.programare-form{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.programare-form input,
+.programare-form textarea{
+  background:#0a3f67;
+  color:#fff;
+  border:none;
+  border-radius:12px;
+  padding:12px 14px;
+  font-size:20px;
+  outline:none;
+}
+.programare-form textarea{ grid-column: 1 / -1; }
+
+.programare-actions{
+  grid-column: 1 / -1;
+  display:flex;
+  gap:14px;
+  align-items:center;
+  flex-wrap:wrap;
+}
+
+/* butoane cu animație discretă */
+.btn-submit{
+  background: linear-gradient(90deg,#FFD000,#FFAA00);
+  color:#111;
+  font-weight:900;
+  padding:14px 24px;
+  border:none;
+  border-radius:999px;
+  cursor:pointer;
+  box-shadow:0 8px 0 rgba(0,0,0,.25), 0 20px 30px rgba(0,0,0,.25);
+  transition: transform .18s ease, box-shadow .18s ease, filter .18s ease;
+}
+.btn-submit:hover{ transform: translateY(-2px) scale(1.02); filter:saturate(1.05); }
+.btn-submit:active{ transform: translateY(0) scale(.99); box-shadow:0 4px 0 rgba(0,0,0,.28); }
+
+.btn-ghost{
+  display:inline-block;
+  color:#fff;
+  border:2px solid rgba(255,255,255,.6);
+  border-radius:999px;
+  padding:12px 18px;
+  text-decoration:none;
+  font-weight:800;
+  transition: background .18s ease, transform .18s ease;
+}
+.btn-ghost:hover{ background:rgba(255,255,255,.1); transform: translateY(-2px); }
+
+@media (max-width: 900px){
+  .programare-form{ grid-template-columns:1fr; }
+}
+
+/* ——— Mutăm secțiunile de mai jos ca să nu se suprapună ——— */
+.framedesktopsize-w1728h5149-content4{          /* Bonusuri */
+  top: 4620px !important;                        /* 4040 + 520 (înălțimea programării) + ~60px spațiu */
+}
+.framedesktopsize-w1728h5149-footer1{           /* Footer */
+  top: 5144px !important;                        /* 4620 + 444 (înălțimea Bonusuri) + ~80px spațiu */
+}
+
+/* ——— creștem înălțimea containerului mare ca să încapă tot ——— */
+.framedesktopsize-w1728h5149-framedesktopsize-w1728h5149{
+  height: 5600px !important;
+}
+
+/* ——— asigurăm că secțiunea dinainte nu taie conținutul ——— */
+.framedesktopsize-w1728h5149-content3,
+.framedesktopsize-w1728h5149-contentpage32{
+  overflow: visible !important;
+}
+/* mini eyebrow + linie ca în site */
+.pi-eyebrow{
+  font-family: "Alegreya Sans";
+  font-weight:800;
+  opacity:.95;
+  margin:0;
+  font-size:28px;
+}
+.pi-underline{
+  width:145px; height:4px; background:#fff; opacity:.85;
+  margin:8px 0 14px;
+  border-radius:2px;
+}
+
+/* buton WhatsApp în form */
+.btn-whatsapp{
+  display:inline-flex; align-items:center; gap:10px;
+  background: linear-gradient(90deg,#25D366,#1ebe57);
+  color:#0b2b13;
+  font-weight:900;
+  padding:12px 18px;
+  border-radius:999px;
+  text-decoration:none;
+  box-shadow:0 8px 0 rgba(0,0,0,.25), 0 20px 30px rgba(0,0,0,.25);
+  transform: translateY(0);
+  transition: transform .18s ease, filter .18s ease, box-shadow .18s ease;
+}
+.btn-whatsapp .wa-ico{ width:18px; height:18px; }
+.btn-whatsapp:hover{ transform: translateY(-2px) scale(1.02); filter:saturate(1.05); }
+.btn-whatsapp:active{ transform: translateY(0) scale(.99); box-shadow:0 4px 0 rgba(0,0,0,.28); }
+
+.programare-hint{
+  font-weight:700; opacity:.9;
+}
+
+/* buton plutitor WhatsApp (CTA global) */
+/* 1) Containerul nu mai desenează cerc/umbră */
+.whatsapp-fab{
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  width: 72px;         /* aceeași mărime ca call */
+  height: 72px;
+  display: block;
+  z-index: 50;
+  transition: transform .18s ease;
+}
+
+.whatsapp-fab:hover{
+  transform: translateY(-2px) scale(1.08);
+}
+
+/* SVG se scalează corect și primește umbra doar pe formă */
+.whatsapp-fab svg{
+  width: 100%;
+  height: 100%;
+  display: block;
+  filter: drop-shadow(0 10px 18px rgba(0,0,0,.35));
+}
+
+
+
+/* aliniere/coerență subtilă cu site-ul */
+.programare-title{ margin-top: 2px; }
+.programare-actions{ gap:14px; }
+.bk-row{ display:grid; grid-template-columns:1fr 1fr; gap:16px; margin:10px 0 6px; }
+@media (max-width: 900px){ .bk-row{ grid-template-columns:1fr; } }
+
+.bk-label{ display:block; font-weight:800; margin-bottom:6px; opacity:.95; }
+.bk-date{ width:100%; border:none; border-radius:12px; padding:12px 14px; font-size:18px; background:#0a3f67; color:#fff; }
+
+.bk-slots{ display:flex; flex-wrap:wrap; gap:10px; min-height:46px; }
+.bk-slot{
+  padding:10px 14px; border-radius:12px; cursor:pointer; user-select:none;
+  background:#0a3f67; color:#fff; font-weight:800; border:2px solid transparent;
+  transition:transform .15s ease, filter .15s ease, border-color .15s ease;
+}
+.bk-slot:hover{ transform:translateY(-2px); filter:saturate(1.1); }
+.bk-slot.is-disabled{ opacity:.35; cursor:not-allowed; filter:grayscale(.2); }
+.bk-slot.is-active{ border-color:#FFD000; }
+/* ———— POZIȚIILE TALE (le poți lăsa exact cum sunt) ———— */
+.framedesktopsize-w1728h5149-group5 {
+  top: 124px;
+  left: 1290px;
+  width: 378px;
+  height: 205px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 1;
+}
+
+.framedesktopsize-w1728h5149-group35 {
+  top: 782px;
+  left: 1290px;
+  width: 378px;
+  height: 205px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 1;
+}
+
+.framedesktopsize-w1728h5149-group36 {
+  top: 451px;
+  left: 1290px;
+  width: 378px;
+  height: 205px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 1;
+}
+
+/* ———— „Pata de lumină” generică pentru fiecare grup ———— */
+/* Nu atinge conținutul, e doar un background moale în spate */
+.framedesktopsize-w1728h5149-group5,
+.framedesktopsize-w1728h5149-group35,
+.framedesktopsize-w1728h5149-group36 {
+  border: 0 !important;       /* fără punctate */
+  pointer-events: none;        /* să nu blocheze click-urile */
+  z-index: 0;                  /* stă sub text/poze */
+}
+
+/* Pata propriu-zisă */
+.framedesktopsize-w1728h5149-group5::before,
+.framedesktopsize-w1728h5149-group35::before,
+.framedesktopsize-w1728h5149-group36::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 999px;        /* formă eliptică */
+  pointer-events: none;
+  z-index: 0;
+
+  /* centrul petei spre stânga (unde e iconița) – ajustezi ușor % dacă vrei */
+  --cx: 32%;
+  --cy: 50%;
+
+  /* culoare: galben → se pierde în #002F5F  */
+  background:
+    radial-gradient( 100% 85% at var(--cx) var(--cy),
+      rgba(255, 228, 26, .95) 0%,
+      rgba(255, 228, 26, .50) 28%,
+      rgba(255, 228, 26, .18) 55%,
+      rgba(255, 228, 26, .08) 70%,
+      rgba(0, 47, 95, 0)      100%
+    );
+
+  /* „Feather” suplimentar pentru margini foarte moi */
+  filter: blur(32px);
+  opacity: .95;               /* coboară spre .75 pentru mai discret */
+}
+
+/* Dacă vrei pătarea puțin diferită între cele 3, setezi centrul separat */
+.framedesktopsize-w1728h5149-group5::before  { --cx: 28%; --cy: 46%; } /* sus (Fulger)  */
+.framedesktopsize-w1728h5149-group36::before { --cx: 28%; --cy: 50%; } /* mijloc (Monedă) */
+.framedesktopsize-w1728h5149-group35::before { --cx: 28%; --cy: 50%; } /* jos (Bec)     */
+/* Declarăm variabila care controlează centrul pe axa X, ca să poată fi animată */
+@property --cx {
+  syntax: '<percentage>';
+  inherits: false;
+  initial-value: 72%;
+}
+
+/* (opțional) putem anima și Y, dacă vrei un mic ‘respirat’ vertical */
+@property --cy {
+  syntax: '<percentage>';
+  inherits: false;
+  initial-value: 50%;
+}
+
+/* Animația de sweep: stânga ⇄ dreapta */
+@keyframes pi-light-sweep {
+  0%   { --cx: 22%; }
+  50%  { --cx: 78%; }
+  100% { --cx: 22%; }
+}
+
+/* (opțional) un mic ‘breath’ vertical extrem de subtil */
+@keyframes pi-light-breathe {
+  0%,100% { --cy: 50%; }
+  50%     { --cy: 48%; }
+}
+
+/* Respectă preferințele de „reduce motion” */
+@media (prefers-reduced-motion: reduce) {
+  .framedesktopsize-w1728h5149-group5::before,
+  .framedesktopsize-w1728h5149-group36::before,
+  .framedesktopsize-w1728h5149-group35::before {
+    animation: none !important;
+  }
+}
+/* Petă lumină – rămâne setup-ul tău existent, doar adăugăm animația */
+.framedesktopsize-w1728h5149-group5::before,
+.framedesktopsize-w1728h5149-group36::before,
+.framedesktopsize-w1728h5149-group35::before {
+  /* ... tot ce aveai deja: content, inset, border-radius, background radial, blur etc. ... */
+  animation:
+    pi-light-sweep 9s ease-in-out infinite,
+    pi-light-breathe 6s ease-in-out infinite; /* opțional; scoate-l dacă nu-l vrei */
+  will-change: contents; /* hint pt. compositor */
+}
+
+/* Stagger (să nu se miște toate în același timp) */
+.framedesktopsize-w1728h5149-group5::before  { animation-delay: 0s,  0s;  }
+.framedesktopsize-w1728h5149-group36::before { animation-delay: 1.2s, .3s; }
+.framedesktopsize-w1728h5149-group35::before { animation-delay: 2.4s, .6s; }
+.pi-call-overlay{
+  position:absolute;
+  top:753px;          /* aceeași poziție ca .framedesktopsize...-rectangle8 */
+  left:0;
+  width:318px;        /* aceeași lățime */
+  height:65px;        /* aceeași înălțime */
+  border-radius:38px; /* aceeași rază */
+  z-index: 1000;      /* peste toate straturile din hero */
+  display:block;
+  cursor:pointer;
+}
+.pi-call-overlay:hover{ outline:2px solid rgba(255,255,255,.15); }
+@media (pointer:coarse){
+  .pi-call-overlay{ height:72px; } /* țintă mai mare pe touch */
+}
+.pi-call-overlay-2{
+  position:absolute;
+  right:135px;       /* la fel ca .framedesktopsize-w1728h5149-rectangle161 */
+  bottom:83px;       /* la fel ca .framedesktopsize-w1728h5149-rectangle161 */
+  width:303px;       /* la fel ca .framedesktopsize-w1728h5149-rectangle161 */
+  height:80px;       /* la fel ca .framedesktopsize-w1728h5149-rectangle161 */
+  border-radius:41px;
+  z-index:1000;
+  display:block;
+  cursor:pointer;
+}
+.pi-call-overlay-2:hover{ outline:2px solid rgba(255,255,255,.15); }
+/* Face imaginea-buton mai rotunjită și „curată” vizual */
+.framedesktopsize-w1728h5149-rectangle162{
+  border-radius: 48px !important;   /* mai rotund decât 41px */
+  image-rendering: auto;
+}
+
+/* Overlay clickabil, exact peste poziția și dimensiunile imaginii */
+.pi-wa-overlay-prog{
+  position:absolute;
+  left: 43px;           /* identic cu .framedesktopsize-w1728h5149-rectangle162 */
+  bottom: -42px;        /* identic cu .framedesktopsize-w1728h5149-rectangle162 */
+  width: 449px;         /* identic cu .framedesktopsize-w1728h5149-rectangle162 */
+  height: 91px;         /* identic cu .framedesktopsize-w1728h5149-rectangle162 */
+  border-radius: 48px;  /* egal cu imaginea pentru margini netede */
+  z-index: 1500;
+  display:block;
+  cursor:pointer;
+}
+.pi-wa-overlay-prog:hover{
+  box-shadow: 0 0 14px rgba(37,211,102,.35);
+  transition: box-shadow .25s ease;
+}
+/* FAB Telefon – poziționat lângă WhatsApp */
+/* WhatsApp existent (referință aliniere) */
+.whatsapp-fab{ bottom:22px; right:22px; width:160px; height:160px; }
+
+/* CALL – aceleași coordonate pe verticală, spațiere fixă pe orizontală */
+.call-fab{
+  position: fixed;
+  bottom: 22px;                                           /* aceeași distanță ca la WhatsApp */
+  right: calc(22px + 120px + 14px);                        /* 22 (margine) + 88 (WA) + 14 (gap) */
+  width: 160px;                                            /* mărime buton call (schimbă dacă vrei) */
+  height: 160px;
+  display: block;
+  z-index: 51;
+}
+
+/* Umbra DOAR pe forma SVG (fără cerc suplimentar, fără background) */
+.call-fab__svg{
+  width: 100%;
+  height: 100%;
+  display: block;
+  filter: drop-shadow(0 12px 18px rgba(0,0,0,.35));
+  transition: transform .18s ease, filter .18s ease;
+}
+.call-fab:hover .call-fab__svg{
+  transform: translateY(-3px) scale(1.06);
+  filter: drop-shadow(0 16px 28px rgba(0,0,0,.45));
+}
+
+/* dacă pe mobil vrei să le micșorezi sincron */
+@media (max-width:480px){
+  .whatsapp-fab{ width:70px; height:70px; }
+  .call-fab{
+    right: calc(22px + 70px + 12px);
+    width:70px; height:70px;
+  }
+}
+/* ===== Zoom & Center – varianta stabilă ===== */
+:root {
+  --design-width: 1728px;   /* lățimea ta de design (schimbă dacă e altă valoare) */
+  --zoom: 0.94;             /* cât de mic vrei site-ul (0.75–1.00) */
+}
+
+/* cutia EXTERIOARĂ – are lățimea deja micșorată, deci browserul poate centra corect */
+.zoom-wrap {
+  width: calc(var(--design-width) * var(--zoom));
+  height: ;
+  margin: 0 auto;            /* centrează pe orizontală */
+  position: relative;
+  overflow: visible;         /* nu tăiem elementele absolute/decorative */
+}
+
+/* cutia INTERIOARĂ – conținutul real, scalat din colțul stânga-sus */
+.zoom-content {
+  width: var(--design-width);
+  transform: scale(var(--zoom));
+  transform-origin: top left;
+  backface-visibility: hidden;
+  will-change: transform;
+}
+
+/* Elemente fixed rămân „deasupra” corect */
+.zoom-content, .zoom-wrap { isolation: isolate; }
+
+/* Pe ecrane mici: nu mai micșorăm, lăsăm 100% pentru lizibilitate */
+@media (max-width: 1024px) {
+  .zoom-wrap {
+    width: 100%;
+  }
+  .zoom-content {
+    width: 100%;
+    transform: none;
+  }
+}
+/* ===== End ===== */
+/* Fundal global pentru marginile din afara conținutului */
+html, body {
+  min-height: 100%;
+  background: #00437e; /* pune nuanța ta de albastru */
+  
+}
+/* FIX MOBIL - Container responsive */
+/* FIX OVERFLOW - Previne elementele absolute să depășească */
+@media (max-width: 1668px) {
+  .framedesktopsize-w1728h5149-framedesktopsize-w1728h5149 {
+    overflow-x: hidden !important;
+  }
+  
+  html, body {
+    overflow-x: hidden !important;
+  }
+}
+
+/* FIX MOBIL - Responsive sub 768px */
+@media (max-width: 768px) {
+  .framedesktopsize-w1728h5149-framedesktopsize-w1728h5149 {
+    width: 100vw !important;
+    max-width: 100%;
+    overflow-x: hidden !important;
+  }
+  
+  /* Ascunde elementele care depășesc pe mobil */
+  .framedesktopsize-w1728h5149-group5,
+  .framedesktopsize-w1728h5149-group35,
+  .framedesktopsize-w1728h5149-group36 {
+    display: none !important;
+  }
+}
+/* AUTO-FIT MOBIL - Zoom out și centrat */
+@media (max-width: 768px) {
+  .framedesktopsize-w1728h5149-container1 {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    overflow-x: hidden;
+  }
+  
+  .framedesktopsize-w1728h5149-framedesktopsize-w1728h5149 {
+    /* Calculează scale automat bazat pe viewport */
+    width: 1728px !important; /* width-ul original de design */
+    transform: scale(calc(100vw / 1728));
+    transform-origin: top center;
+    margin: 0 auto;
+  }
+}
+/* TEST ZOOM - Foarte vizibil */
+/* ZOOM UNIVERSAL - MOBIL */
+/* ZOOM MOBIL - Fix pentru dev tools + auto pe telefon real */
+@media (max-width: 768px) {
+  body {
+    /* Zoom fix - funcționează în dev tools */
+    zoom: 0.25 !important;
+    
+    /* Centrează totul */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    overflow-x: hidden;
+    background: #00437e;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Wrapper - centrează */
+  .framedesktopsize-w1728h5149-container1 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  /* Container principal - centrează */
+  .framedesktopsize-w1728h5149-framedesktopsize-w1728h5149 {
+    margin: 0 auto;
+    position: relative;
+  }
+  
+  html {
+    overflow-x: hidden;
+  }
+}
+
+/* Telefoane mici - zoom mai mic */
+@media (max-width: 400px) {
+  body {
+    zoom: 0.45 !important;
+  }
+}
+
+/* Telefoane mari / tablete mici - zoom mai mare */
+@media (min-width: 481px) and (max-width: 768px) {
+  body {
+    zoom: 0.55 !important;
+  }
+}
